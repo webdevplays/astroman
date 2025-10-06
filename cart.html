@@ -1,0 +1,393 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+	<meta name="keywords" content="HTML5 Template, comics, ebook, comic art, anime, comic book, SEO" />
+	<meta name="description" content="Comixo - Comic Books & Art Studio HTML5 Template" />
+	<title>Comixo - Comic Books & Art Studio HTML5 Template</title>
+
+	<!--font-awesome icons link-->
+	<link rel="stylesheet" href="css/all.min.css">
+
+	<!-- Bootstrap CSS -->
+	<link rel="stylesheet" href="css/bootstrap.min.css">
+	<link rel="stylesheet" href="css/slick.css">
+	<link rel="stylesheet" href="css/venobox.min.css">
+	<!--main style file-->
+	<link rel="stylesheet" href="css/style.css">
+	<link rel="stylesheet" href="css/responsive.css">
+</head>
+
+<body class="inner-page">
+	<!-- perloader -->
+	<div id="preloader">
+		<div id="loading-center">
+			<div id="loading-center-absolute">
+				<div class="object" id="object_one"></div>
+				<div class="object" id="object_two"></div>
+				<div class="object" id="object_three"></div>
+				<div class="object" id="object_four"></div>
+			</div>
+		</div>
+	</div>
+	<!-- preloader -->
+
+	<!-- HEADER AREA START -->
+	<nav class="navbar navbar-expand-lg navbar-light sticky-top">
+		<div class="container">
+			<a class="navbar-brand" href="index.html">Comixo<span>.</span></a>
+			<button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+				<span class="navbar-toggler-icon"></span>
+			</button>
+			<div class="collapse navbar-collapse" id="navbarSupportedContent">
+				<ul class="navbar-nav m-auto mb-2 mt-0 mb-lg-0">
+					<li class="nav-item">
+						<a class="nav-link" href="index.html">Home</a>
+					</li>
+					<li class="nav-item">
+						<a class="nav-link" href="index.html#about">About</a>
+					</li>
+					<li class="nav-item">
+						<a class="nav-link" href="index.html#new-comics">Comics</a>
+					</li>
+					<li class="nav-item">
+						<a class="nav-link" href="index.html#blog">Blog</a>
+					</li>
+					<li class="nav-item">
+						<a class="nav-link" data-bs-toggle="modal" data-bs-target="#contact-modal">Contact</a>
+					</li>
+				</ul>
+				<div class="menu-action d-flex">
+					<div class="action-icon">
+						<a href="bookmark.html" class="menu-icon"><i class="fa-solid fa-bookmark"></i></a>
+						<a href="cart.html" class="menu-icon"><span>2</span><i class="fa-solid fa-cart-shopping"></i></a>
+						<a data-bs-toggle="offcanvas" data-bs-target="#offcanvasRight" aria-controls="offcanvasRight" class="menu-icon mobile-v-show"><i class="fa-solid fa-magnifying-glass"></i></a>
+					</div>
+					<a href="cart.html#" class="button-secondary">Free Comics</a>
+					<a href="cart.html#" class="ham-button" data-bs-toggle="offcanvas" data-bs-target="#offcanvasRight" aria-controls="offcanvasRight">
+						<div class="hamburger-menu">
+							<div class="nav-line"></div>
+						</div>
+					</a>
+				</div>
+			</div>
+		</div>
+	</nav>
+	<!-- right-menu modal -->
+	<div class="offcanvas offcanvas-end" tabindex="-1" id="offcanvasRight" aria-labelledby="offcanvasRightLabel">
+		<div class="offcanvas-header">
+			<h5 class="offcanvas-title" id="offcanvasRightLabel">Quick Menu</h5>
+			<button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+		</div>
+		<div class="offcanvas-body side-menu">
+			<form>
+				<input type="text" class="form-control" placeholder="Search by Comic Name">
+				<button type="submit"><i class="fa-solid fa-magnifying-glass"></i></button>
+			</form>
+			<div class="row">
+				<div class="col-lg-6 menu-comic">
+					<a href="cart.html#"><img src="images/comic1.png" alt="comic" class="img-fluid"></a>
+				</div>
+				<div class="col-lg-6 menu-comic">
+					<a href="cart.html#"><img src="images/popular1.png" alt="comic" class="img-fluid"></a>
+				</div>
+				<div class="col-lg-6 menu-comic">
+					<a href="cart.html#"><img src="images/popular2.png" alt="comic" class="img-fluid"></a>
+				</div>
+				<div class="col-lg-6 menu-comic">
+					<a href="cart.html#"><img src="images/comic3.png" alt="comic" class="img-fluid"></a>
+				</div>
+			</div>
+			<div class="row pt-5">
+				<div class="col-lg-12 text-center">
+					<a href="cart.html#" class="button-primary">Browse All</a>
+				</div>
+			</div>
+			<div class="social-media mobile-v-hide text-center">
+				<p>Follow Us</p>
+				<a href="cart.html#"><i class="fa-brands fa-facebook-f"></i></a>
+				<a href="cart.html#"><i class="fa-brands fa-twitter"></i></a>
+				<a href="cart.html#"><i class="fa-brands fa-twitch"></i></a>
+				<a href="cart.html#"><i class="fa-brands fa-youtube"></i></a>
+			</div>
+		</div>
+	</div>
+	<!-- contact modal -->
+	<div class="modal fade" id="contact-modal" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+		<div class="modal-dialog modal-dialog-centered modal-xl">
+			<div class="modal-content">
+				<div class="modal-header">
+					<h5 class="modal-title" id="exampleModalLabel">Contact Us</h5>
+					<button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+				</div>
+				<form>
+					<div class="modal-body">
+						<div class="row">
+							<div class="col-lg-7">
+								<div class="row">
+									<div class="col-lg-6">
+										<input type="text" class="form-control" placeholder="Your Name">
+									</div>
+									<div class="col-lg-6">
+										<input type="email" class="form-control" placeholder="Your Email">
+									</div>
+									<div class="col-lg-6">
+										<input type="text" class="form-control" placeholder="Your Phone">
+									</div>
+									<div class="col-lg-6">
+										<input type="text" class="form-control" placeholder="Subject">
+									</div>
+									<div class="col-lg-12">
+										<textarea class="form-control" placeholder="Write Your Comment Here..." rows="3"></textarea>
+									</div>
+								</div>
+							</div>
+							<div class="col-lg-5">
+								<div class="contact-item">
+									<p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Accusamus odit aliquid consectetur, veniam.</p>
+									<div class="row">
+										<div class="col-6 col-lg-6 contact-info">
+											<i class="fa-solid fa-location-dot"></i>
+											<h3>Address:</h3>
+											<p>Dhanmondi Road No. 32, Dhaka.</p>
+										</div>
+										<div class="col-6 col-lg-6 contact-info">
+											<i class="fa-solid fa-phone"></i>
+											<h3>Phone:</h3>
+											<p>+(123) 450 336 789</p>
+										</div>
+										<div class="col-6 col-lg-6 contact-info mb-0">
+											<i class="fa-solid fa-envelope"></i>
+											<h3>Email:</h3>
+											<p>comixo@mail.com</p>
+										</div>
+										<div class="col-6 col-lg-6 contact-info mb-0">
+											<i class="fa-solid fa-wifi"></i>
+											<h3>Connect:</h3>
+											<div class="social">
+												<a href="cart.html#"><i class="fa-brands fa-facebook-f"></i></a>
+												<a href="cart.html#"><i class="fa-brands fa-twitter"></i></a>
+												<a href="cart.html#"><i class="fa-brands fa-twitch"></i></a>
+												<a href="cart.html#"><i class="fa-brands fa-youtube"></i></a>
+											</div>
+										</div>
+									</div>
+								</div>
+							</div>
+						</div>
+					</div>
+					<div class="modal-footer">
+						<button type="submit" class="button-primary">Send Message</button>
+					</div>
+				</form>
+			</div>
+		</div>
+	</div>
+	<!-- HEADER AREA ENDS -->
+
+	<!-- cart -->
+	<section id="page-title">
+		<div id="backtotop">
+			<a href="cart.html#page-title" id="backtotop-value"><i class="fa-solid fa-arrow-up"></i></a>
+		</div>
+		<div class="container">
+			<div class="row">
+				<div class="section-title">
+					<div class="row">
+						<div class="col-lg-5">
+							<span>Add to Cart</span>
+							<h3>Checkout The Cart Page.</h3>
+						</div>
+					</div>
+				</div>
+			</div>
+		</div>
+	</section>
+	<section id="cart">
+		<div class="container">
+			<div class="row">
+				<div class="col-lg-12">
+					<div class="row cart-main">
+						<div class="col-lg-12">
+							<div class="cart-item">
+								<div class="row">
+									<div class="col-lg-1 col-md-12 tablet-hide">
+										<h4>01</h4>
+									</div>
+									<div class="col-lg-2 col-md-2">
+										<img src="images/comic1.png" alt="comic-img" class="img-fluid">
+									</div>
+									<div class="col-lg-2 col-md-3">
+										<span>Comic Name</span>
+										<h3>Super Knight: Next Episode Comics</h3>
+									</div>
+									<div class="col-lg-2 col-md-2">
+										<span>Quantity</span>
+										<input type="number" class="form-control" value="1" min="1">
+									</div>
+									<div class="col-lg-2 col-md-2">
+										<span>Price</span>
+										<h3>$132.46</h3>
+									</div>
+									<div class="col-lg-2 col-md-3">
+										<span>Action</span>
+										<a href="cart.html#"><i class="fa-solid fa-trash"></i></a>
+										<a href="cart.html#"><i class="fa-solid fa-pen-to-square second"></i></a>
+									</div>
+									<div class="col-lg-1 col-md-1 tablet-hide">
+										<span>Subtotal</span>
+										<h3>$132.46</h3>
+									</div>
+								</div>
+							</div>
+						</div>
+						<div class="col-lg-12">
+							<div class="cart-item top-no-border">
+								<div class="row">
+									<div class="col-lg-1 col-md-12 tablet-hide">
+										<h4>02</h4>
+									</div>
+									<div class="col-lg-2 col-md-2">
+										<img src="images/popular1.png" alt="comic-img" class="img-fluid">
+									</div>
+									<div class="col-lg-2 col-md-3">
+										<span>Comic Name</span>
+										<h3>Red Square V: Final Episode Comics</h3>
+									</div>
+									<div class="col-lg-2 col-md-2">
+										<span>Quantity</span>
+										<input type="number" class="form-control" value="2" min="1">
+									</div>
+									<div class="col-lg-2 col-md-2">
+										<span>Price</span>
+										<h3>$240.64</h3>
+									</div>
+									<div class="col-lg-2 col-md-3">
+										<span>Action</span>
+										<a href="cart.html#"><i class="fa-solid fa-trash"></i></a>
+										<a href="cart.html#"><i class="fa-solid fa-pen-to-square second"></i></a>
+									</div>
+									<div class="col-lg-1 tablet-hide">
+										<span>Subtotal</span>
+										<h3>$240.64</h3>
+									</div>
+								</div>
+							</div>
+						</div>
+					</div>
+				</div>
+			</div>
+			<div class="row pt-5">
+				<div class="col-4 col-lg-6 cart-footer">
+					<a href="cart.html#">Apply Coupon Code</a>
+				</div>
+				<div class="col-8 col-lg-6 text-end">
+					<a href="cart.html#" class="button-primary">Pay $362.06</a>
+				</div>
+			</div>
+		</div>
+		<div class="marquee">
+			<span class="marquee-1">
+				<span class="text">Comic Book<img src="images/star.png" alt="star"></span>
+				<span class="text">Comic Arts<img src="images/star.png" alt="star"></span>
+				<span class="text">Comic Book<img src="images/star.png" alt="star"></span>
+				<span class="text">Comic Arts<img src="images/star.png" alt="star"></span>
+				<span class="text">Comic Book<img src="images/star.png" alt="star"></span>
+				<span class="text">Comic Arts<img src="images/star.png" alt="star"></span>
+				<span class="marquee-2">
+					<span class="text">Comic Book<img src="images/star.png" alt="star"></span>
+					<span class="text">Comic Arts<img src="images/star.png" alt="star"></span>
+					<span class="text">Comic Book<img src="images/star.png" alt="star"></span>
+					<span class="text">Comic Arts<img src="images/star.png" alt="star"></span>
+					<span class="text">Comic Book<img src="images/star.png" alt="star"></span>
+					<span class="text">Comic Arts<img src="images/star.png" alt="star"></span>
+				</span>
+			</span>
+		</div>
+	</section>
+	<!-- cart -->
+
+	<!-- FOOTER AREA START -->
+	<section id="footer">
+		<div class="container">
+			<div class="row">
+				<div class="col-lg-3 footer-logo">
+					<a href="index.html">Comixo<span>.</span></a>
+					<img src="images/footer-icon.png" alt="bat-img">
+				</div>
+				<div class="col-lg-2 col-md-4 footer-menu">
+					<h3>Quick Link</h3>
+					<a href="cart.html#">Home Page</a>
+					<a href="cart.html#">About</a>
+					<a href="cart.html#">Contact Us</a>
+				</div>
+				<div class="col-lg-2 col-md-4 footer-menu">
+					<h3>Community</h3>
+					<a href="cart.html#">Career Page</a>
+					<a href="cart.html#">FAQ</a>
+					<a href="cart.html#">Supports</a>
+					<a href="cart.html#">Privacy Policy</a>
+					<a href="cart.html#">Affiliate Marketing</a>
+					<a href="cart.html#">Partnership</a>
+					<a href="cart.html#">Terms & Condition</a>
+				</div>
+				<div class="col-lg-2 col-md-4 footer-menu">
+					<h3>Action Link</h3>
+					<a href="cart.html#">Contact Us</a>
+					<a href="cart.html#">Payments</a>
+					<a href="cart.html#">Comic Books</a>
+					<a href="cart.html#">Community</a>
+				</div>
+				<div class="col-lg-3 footer-action">
+					<h3>Connect Us</h3>
+					<div class="footer-social">
+						<a href="cart.html#"><i class="fa-brands fa-facebook-f"></i></a>
+						<a href="cart.html#"><i class="fa-brands fa-instagram"></i></a>
+						<a href="cart.html#"><i class="fa-brands fa-twitter"></i></a>
+						<a href="cart.html#"><i class="fa-brands fa-youtube"></i></a>
+						<a href="cart.html#"><i class="fa-brands fa-tiktok"></i></a>
+					</div>
+					<h3>Get The App</h3>
+					<div class="footer-download">
+						<a href="cart.html#" class="button-primary android"><i class="fa-brands fa-google-play"></i> Play Store</a>
+						<a href="cart.html#" class="button-primary ios"><i class="fa-brands fa-apple"></i> App Store</a>
+					</div>
+				</div>
+			</div>
+		</div>
+	</section>
+	<!-- FOOTER AREA END -->
+
+	<!-- COPY_RIGHT AREA START -->
+	<section id="copy_right">
+		<div class="container">
+			<div class="row copyright-txt">
+				<div class="col-lg-6">
+					<span>LANGUAGE: </span>
+					<a href="cart.html#">BAN</a>
+					<a href="cart.html#">NL</a>
+					<a href="cart.html#" class="active">EN</a>
+					<a href="cart.html#">FR</a>
+					<a href="cart.html#">EU</a>
+				</div>
+				<div class="col-lg-6 text-end">
+					<p>&copy; Made by EpikTheme. All Rights Reserved.</p>
+				</div>
+			</div>
+		</div>
+	</section>
+	<!-- COPY_RIGHT AREA END -->
+
+	<!-- JavaScript -->
+	<script src="js/jquery-3.6.3.min.js"></script>
+	<script src="js/bootstrap.bundle.min.js"></script>
+	<script src="js/slick.min.js"></script>
+	<script src="js/venobox.min.js"></script>
+	<script src="js/counter.js"></script>
+	<script src="js/waypoints.min.js"></script>
+	<script src="js/custom.js"></script>
+</body>
+
+</html>
