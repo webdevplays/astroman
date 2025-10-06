@@ -1,0 +1,507 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Naked Crab Man | NCM</title>
+    <link
+      href="https://cdnjs.cloudflare.com/ajax/libs/tailwindcss/2.2.19/tailwind.min.css"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Sigmar:wght@400;700;800;900&family=Happy+Monkey:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="icon" href="images/logo.jpg" type="image/jpeg" />
+    <style>
+      body {
+        font-family: "Happy Monkey", sans-serif;
+        background: #3a1a42;
+        color: white;
+        min-height: 100vh;
+      }
+
+      h1,
+      h2,
+      h3,
+      h4,
+      h5,
+      h6 {
+        font-family: "Sigmar", sans-serif;
+        letter-spacing: 0.03em;
+      }
+
+      .profile-container {
+        background-image: linear-gradient(
+            rgba(45, 20, 54, 0.8),
+            rgba(45, 20, 54, 0.95)
+          ),
+          url("images/bg.jpg");
+        background-size: cover;
+        background-position: center;
+        background-attachment: fixed;
+      }
+
+      .tweet-placeholder {
+        transition: all 0.4s ease;
+        border-radius: 16px;
+        overflow: hidden;
+        box-shadow: 0 8px 20px rgba(23, 24, 43, 0.5);
+        background-color: #f6d68b;
+        border: 3px solid #17182b;
+        padding: 1.5rem;
+        margin-bottom: 2rem;
+        color: #17182b;
+      }
+
+      .tweet-placeholder:hover {
+        transform: translateY(-8px) scale(1.01);
+        box-shadow: 0 12px 30px rgba(23, 24, 43, 0.6);
+      }
+
+      .profile-picture {
+        border: 6px solid #4ab6a5;
+        box-shadow: 0 4px 30px rgba(23, 24, 43, 0.5);
+        transition: all 0.5s ease;
+        background-color: #4ab6a5;
+      }
+
+      .profile-picture:hover {
+        transform: scale(1.03);
+        border-color: #f6d68b;
+      }
+
+      .social-icon {
+        transition: all 0.3s ease;
+      }
+
+      .social-icon:hover {
+        transform: scale(1.2) rotate(5deg);
+        filter: drop-shadow(0 0 8px rgba(74, 182, 165, 0.6));
+      }
+
+      .headline {
+        text-shadow: 3px 3px 0px #17182b;
+        font-weight: 800;
+      }
+
+      .sub-headline {
+        text-shadow: 2px 2px 0px #17182b;
+        font-weight: 600;
+        color: #f6d68b;
+      }
+
+      .telegram-button {
+        background: #4ab6a5;
+        transition: all 0.3s ease;
+        box-shadow: 0 4px 0px #17182b;
+        border: 2px solid #17182b;
+      }
+
+      .telegram-button:hover {
+        background: #5cc7b6;
+        transform: translateY(-3px) scale(1.05);
+        box-shadow: 0 7px 0px #17182b;
+      }
+
+      .social-buttons {
+        display: flex;
+        justify-content: center;
+        margin-top: 1.5rem;
+        gap: 1rem;
+        flex-wrap: wrap;
+      }
+
+      .social-btn {
+        display: flex;
+        align-items: center;
+        padding: 0.75rem 1.5rem;
+        border-radius: 9999px;
+        font-weight: 600;
+        transition: all 0.3s ease;
+        box-shadow: 0 4px 0px #17182b;
+        font-family: "Sigmar", sans-serif;
+        letter-spacing: 0.03em;
+        border: 2px solid #17182b;
+      }
+
+      .twitter-btn {
+        background: #4ab6a5;
+      }
+
+      .twitter-btn:hover {
+        background: #5cc7b6;
+        transform: translateY(-3px) scale(1.05);
+        box-shadow: 0 7px 0px #17182b;
+      }
+
+      .dexscreener-btn {
+        background: #d66b48;
+      }
+
+      .dexscreener-btn:hover {
+        background: #e77c59;
+        transform: translateY(-3px) scale(1.05);
+        box-shadow: 0 7px 0px #17182b;
+      }
+
+      .dextools-btn {
+        background: #c24646;
+      }
+
+      .dextools-btn:hover {
+        background: #d35757;
+        transform: translateY(-3px) scale(1.05);
+        box-shadow: 0 7px 0px #17182b;
+      }
+
+      .wallet-id {
+        background: rgba(74, 182, 165, 0.2);
+        padding: 0.5rem 1rem;
+        border-radius: 8px;
+        font-family: monospace;
+        transition: all 0.3s ease;
+        border: 1px solid rgba(74, 182, 165, 0.3);
+      }
+
+      .wallet-id:hover {
+        background: rgba(74, 182, 165, 0.3);
+        border-color: rgba(74, 182, 165, 0.5);
+      }
+
+      /* Animation for page load */
+      @keyframes fadeIn {
+        from {
+          opacity: 0;
+          transform: translateY(10px);
+        }
+        to {
+          opacity: 1;
+          transform: translateY(0);
+        }
+      }
+
+      .fade-in {
+        animation: fadeIn 0.8s ease forwards;
+      }
+
+      .delay-1 {
+        animation-delay: 0.1s;
+      }
+
+      .delay-2 {
+        animation-delay: 0.2s;
+      }
+
+      .delay-3 {
+        animation-delay: 0.3s;
+      }
+
+      /* Mobile responsiveness improvements */
+      @media (max-width: 640px) {
+        .social-buttons {
+          gap: 0.5rem;
+        }
+
+        .social-btn {
+          padding: 0.5rem 1rem;
+          font-size: 0.875rem;
+        }
+
+        h1.headline {
+          font-size: 2.25rem;
+        }
+
+        h2.sub-headline {
+          font-size: 1.5rem;
+        }
+      }
+
+      .grok-story {
+        font-size: 1.1rem;
+        line-height: 1.7;
+        padding: 1.5rem;
+        background: rgba(45, 20, 54, 0.8);
+        border-radius: 16px;
+        border: 2px solid #4ab6a5;
+        margin-bottom: 2rem;
+        box-shadow: 0 6px 0 rgba(23, 24, 43, 0.5);
+      }
+
+      .warning-text {
+        color: #c24646;
+        font-weight: bold;
+        text-shadow: 1px 1px 0px #17182b;
+      }
+
+      .highlight-text {
+        color: #f6d68b;
+        font-weight: bold;
+      }
+    </style>
+  </head>
+
+  <body>
+    <div
+      class="profile-container min-h-screen flex flex-col items-center justify-start pt-16 pb-24 px-4"
+    >
+      <!-- Profile Header -->
+      <div class="flex flex-col items-center mb-12 fade-in">
+        <div
+          class="w-48 h-48 md:w-56 md:h-56 rounded-full overflow-hidden profile-picture mb-8"
+        >
+          <img
+            src="images/logo.jpg"
+            alt="Naked Crab Man"
+            class="w-full h-full object-cover"
+          />
+        </div>
+
+        <h1
+          class="text-4xl md:text-5xl font-extrabold mb-4 headline text-center"
+          style="color: #4ab6a5"
+        >
+          Naked Crab Man
+        </h1>
+        <h2
+          class="text-2xl md:text-3xl font-bold mb-8 sub-headline text-center max-w-xl"
+        >
+          $NCM
+        </h2>
+
+        <!-- Main Content -->
+        <div class="grok-story w-full max-w-2xl mb-8">
+          <p>
+            <span class="highlight-text">Introducing Naked Crab Man ($NCM)</span>
+          </p>
+          <p class="mt-4">
+            Before Boys Club, before Pepe—there was Naked Crab Man. A lost relic from the mind of Matt Furie, now reborn on the blockchain as the weirdest, wildest meme coin to ever scuttle across the cryptosphere. No shell. No shame. Just pure meme energy.
+          </p>
+          <p class="mt-4">
+            Join the crustacean cult. Embrace the chaos. $NCM is here.
+          </p>
+        </div>
+
+        <!-- Tweet 1 -->
+        <div class="tweet-placeholder w-full bg-white">
+          <img src="images/1.png" alt="Tweet 1" class="w-full h-auto" />
+        </div>
+
+        <!-- Social Buttons -->
+        <div
+          class="social-buttons flex flex-wrap justify-center gap-4 max-w-3xl mx-auto mt-8 delay-1 fade-in"
+        >
+          <a
+            href="https://t.me/NakedCrabManETH"
+            target="_blank"
+            class="telegram-button social-btn flex items-center py-3 px-6"
+          >
+            <div class="bg-white bg-opacity-20 rounded-full p-1.5 mr-3">
+              <img src="images/tg.png" alt="Telegram" class="w-5 h-5" />
+            </div>
+            <span class="font-bold">Telegram</span>
+          </a>
+
+          <a
+            href="https://x.com/NakedCrabMan"
+            target="_blank"
+            class="twitter-btn social-btn flex items-center py-3 px-6"
+          >
+            <div class="bg-white bg-opacity-20 rounded-full p-1.5 mr-3">
+              <img src="images/x.png" alt="Twitter" class="w-5 h-5" />
+            </div>
+            <span class="font-bold">Twitter</span>
+          </a>
+
+          <a
+            href="index.html#"
+            target="_blank"
+            class="dexscreener-btn social-btn flex items-center py-3 px-6"
+          >
+            <div class="bg-white bg-opacity-20 rounded-full p-1.5 mr-3">
+              <img
+                src="images/dexscreener.png"
+                alt="Dexscreener"
+                class="w-5 h-5"
+              />
+            </div>
+            <span class="font-bold">Dexscreener</span>
+          </a>
+
+          <a
+            href="https://www.dextools.io/app/en/ether/pair-explorer/0xe8a5828d612f3e049059f9e58a052ced9fc934e5?t=1745516707123"
+            target="_blank"
+            class="dextools-btn social-btn flex items-center py-3 px-6"
+          >
+            <div class="bg-white bg-opacity-20 rounded-full p-1.5 mr-3">
+              <img src="images/dextools.png" alt="Dextools" class="w-5 h-5" />
+            </div>
+            <span class="font-bold">Dextools</span>
+          </a>
+        </div>
+
+        <!-- Grok ID -->
+        <div class="mt-8 text-center text-gray-300 text-sm delay-2 fade-in">
+          <p class="wallet-id">0x7771375412e929383DAb38C95409bD17cA6352e3</p>
+        </div>
+      </div>
+
+      <!-- Tweets Container -->
+      <div class="w-full max-w-2xl space-y-8 delay-3 fade-in">
+        <!-- Tweet 2 -->
+        <div class="tweet-placeholder w-full bg-white">
+          <img src="images/2.png" alt="Tweet 2" class="w-full h-auto" />
+        </div>
+
+        <!-- Tweet 3 -->
+        <div class="tweet-placeholder w-full bg-white">
+          <img src="images/3.png" alt="Tweet 3" class="w-full h-auto" />
+        </div>
+
+        <!-- Tweet 4 -->
+        <div class="tweet-placeholder w-full bg-white">
+          <img src="images/4.png" alt="Tweet 4" class="w-full h-auto" />
+        </div>
+
+        <!-- Tweet 5 -->
+        <div class="tweet-placeholder w-full bg-white">
+          <img src="images/5.png" alt="Tweet 5" class="w-full h-auto" />
+        </div>
+
+        <!-- Tweet 6 -->
+        <div class="tweet-placeholder w-full bg-white">
+          <img src="images/6.png" alt="Tweet 6" class="w-full h-auto" />
+        </div>
+      </div>
+      <!-- Tokenomics Section -->
+      <div class="w-full max-w-2xl mt-12 mb-8 fade-in delay-2">
+        <h2
+          class="text-3xl font-bold mb-6 text-center headline"
+          style="color: #4ab6a5"
+        >
+          TOKENOMICS
+        </h2>
+
+        <div class="grok-story w-full max-w-2xl mb-8">
+          <div class="flex flex-wrap justify-center gap-6 text-center">
+            <div
+              class="w-full md:w-5/12 p-4 bg-opacity-30 bg-black rounded-xl border-2 border-[#4ab6a5]"
+            >
+              <h3 class="text-xl font-bold mb-2" style="color: #f6d68b">
+                Ticker
+              </h3>
+              <p class="text-2xl font-bold">$NCM</p>
+            </div>
+
+            <div
+              class="w-full md:w-5/12 p-4 bg-opacity-30 bg-black rounded-xl border-2 border-[#4ab6a5]"
+            >
+              <h3 class="text-xl font-bold mb-2" style="color: #f6d68b">Tax</h3>
+              <p class="text-2xl font-bold">0%</p>
+            </div>
+
+            <div
+              class="w-full md:w-5/12 p-4 bg-opacity-30 bg-black rounded-xl border-2 border-[#4ab6a5]"
+            >
+              <h3 class="text-xl font-bold mb-2" style="color: #f6d68b">
+                Liquidity
+              </h3>
+              <p class="text-2xl font-bold highlight-text">BURNT 🔥</p>
+            </div>
+
+            <div
+              class="w-full md:w-5/12 p-4 bg-opacity-30 bg-black rounded-xl border-2 border-[#4ab6a5]"
+            >
+              <h3 class="text-xl font-bold mb-2" style="color: #f6d68b">
+                Contract
+              </h3>
+              <p class="text-lg font-bold warning-text">RENOUNCED</p>
+              <p class="text-xs mt-1 break-all">
+                0x7771375412e929383DAb38C95409bD17cA6352e3
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <!-- Social Icons at Bottom -->
+      <div class="mt-16 fade-in delay-3">
+        <h3
+          class="text-center text-xl mb-6 font-semibold"
+          style="color: #f6d68b"
+        >
+          Follow Naked Crab Man's Journey
+        </h3>
+        <div class="flex justify-center space-x-6 md:space-x-10">
+          <!-- Twitter/X -->
+          <a
+            href="index.html#"
+            class="social-icon p-3 rounded-full transform transition-all duration-300"
+            style="background: #4ab6a5; border: 2px solid #17182b"
+          >
+            <img
+              src="images/x.png"
+              alt="Twitter"
+              class="w-8 h-8 md:w-10 md:h-10"
+            />
+          </a>
+
+          <!-- Telegram -->
+          <a
+            href="index.html#"
+            class="social-icon p-3 rounded-full transform transition-all duration-300"
+            style="background: #4ab6a5; border: 2px solid #17182b"
+          >
+            <img
+              src="images/tg.png"
+              alt="Telegram"
+              class="w-8 h-8 md:w-10 md:h-10"
+            />
+          </a>
+
+          <!-- Dexscreener -->
+          <a
+            href="index.html#"
+            class="social-icon p-3 rounded-full transform transition-all duration-300"
+            style="background: #d66b48; border: 2px solid #17182b"
+          >
+            <img
+              src="images/dexscreener.png"
+              alt="Dexscreener"
+              class="w-8 h-8 md:w-10 md:h-10"
+            />
+          </a>
+
+          <!-- Dextools -->
+          <a
+            href="index.html#"
+            class="social-icon p-3 rounded-full transform transition-all duration-300"
+            style="background: #c24646; border: 2px solid #17182b"
+          >
+            <img
+              src="images/dextools.png"
+              alt="Dextools"
+              class="w-8 h-8 md:w-10 md:h-10"
+            />
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <script>
+      // Animation functionality
+      document.addEventListener("DOMContentLoaded", function () {
+        // Staggered animation for tweets
+        const tweets = document.querySelectorAll(".tweet-placeholder");
+        tweets.forEach((tweet, index) => {
+          tweet.style.opacity = "0";
+          tweet.style.transform = "translateY(20px)";
+          setTimeout(() => {
+            tweet.style.transition = "all 0.5s ease";
+            tweet.style.opacity = "1";
+            tweet.style.transform = "translateY(0)";
+          }, 300 + index * 150);
+        });
+      });
+    </script>
+  </body>
+</html>
