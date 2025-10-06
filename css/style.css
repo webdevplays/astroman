@@ -849,8 +849,7 @@ p {
 }
 
 .banner-img {
-	-webkit-filter: grayscale(100%);
-	filter: grayscale(100%);
+
 	border: 12px solid white;
 }
 
@@ -1026,8 +1025,6 @@ p {
 
 .about-main img {
 	border-radius: 50%;
-	-webkit-filter: grayscale(100%);
-	filter: grayscale(100%);
 }
 
 .about-main .experience,
